@@ -48,7 +48,7 @@ function assembleBoard(){
 }
 
 function Chessboard() {
-    getSquare("a1")
+    // getSquare("a1")
 
     return (
         <table>
