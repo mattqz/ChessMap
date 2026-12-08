@@ -3,7 +3,6 @@
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
 import './App.css'
-import Chessground from "@react-chess/chessground";
 
 // these styles must be imported somewhere
 import "chessground/assets/chessground.base.css";
@@ -20,7 +19,7 @@ function App() {
       <p>Hello World!</p>
 
       <div align="center">
-        <Chessground />
+        <Chessground`` />
       </div>
     </main>
   )
