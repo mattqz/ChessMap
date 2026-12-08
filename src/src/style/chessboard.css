@@ -1,0 +1,50 @@
+:root {
+    --def-tile-size: 4vw;
+    --light_col: #f6bd8b;
+    --dark_col: #332310;
+}
+
+table {
+    border: solid 5px black;
+    border-collapse: collapse;
+}
+
+td {
+    /* border: solid 1px black; */
+    width: var(--def-tile-size);
+    height: var(--def-tile-size);
+
+    position: relative;
+    vertical-align: top;
+}
+
+.whiteTile {
+    background-color: var(--light_col);
+    color: var(--dark_col);
+}
+.blackTile {
+    background-color: var(--dark_col);
+    color: var(--light_col);
+}
+
+.tileContent {
+    width: inherit;
+    height: inherit;
+
+    display: flex;
+    flex-flow: column;
+    justify-content: space-between;
+}
+
+.tileTopText, .tileBottomText {
+    width: 100%;
+    height: auto;
+    font-size: 1rem;
+    z-index: 3;
+}
+.tileTopText {
+    text-align: left;
+}
+.tileBottomText {
+    text-align: right;
+}
