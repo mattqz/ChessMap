@@ -2,7 +2,6 @@ import { useState } from "react";
 
 // import { useRef, type Ref } from "react";
 import '../style/piece.css';
-import React from "react";
 
 interface PieceAttributes {
     pieceType: [number,number]; // [0,0] -> [5,1]
@@ -35,7 +34,7 @@ class PieceClass {
 
     buildPiece(pieceTypeBuilder: [number,number]=this.pieceType, pieceSelectedBuilder: boolean = this.selected){
         
-        const [selected, setSelected] = React.useState(pieceSelectedBuilder);
+        const [selected, setSelected] = useState(pieceSelectedBuilder);
         
         return (
             <div 
@@ -55,8 +54,6 @@ class PieceClass {
         // DEBUG
         console.log(`Hi! I'm a piece, and I have been clicked!`);
         // -----
-
-        this.selected = true;
     }
 }
 
