@@ -94,7 +94,7 @@ function fillBoard(id: string){
 function Chessboard() {
     // getSquare("a1")
     return (
-        <table>
+        <table className="chessboard">
             <tbody>
                 {assembleBoard()}
             </tbody>
