@@ -1,4 +1,3 @@
-// Importing CSS3 for the website
 import '../style/chessboard.css'
 
 import Piece from './piece';
@@ -85,14 +84,15 @@ function fillBoard(id: string){
         "8g": [3,0],
         "8h": [2,0]
     };
-
+    
     const position = initialPosition[id];
 
-    return position ? <Piece pieceType={position} /> : null;
+    return position ? <Piece pieceType={position} pieceSelected={false} /> : null;
 }
 
 function Chessboard() {
     // getSquare("a1")
+
     return (
         <table className="chessboard">
             <tbody>
